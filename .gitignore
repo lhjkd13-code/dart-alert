@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+corp_code.xml
+corp_codes.pkl
+seen_disclosures.json
+.venv/
+venv/
